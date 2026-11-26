@@ -1,0 +1,20 @@
+# Puzzle inputs are personal and must not be shared (per Advent of Code's request)
+inputs/*
+!inputs/.gitkeep
+*.input
+input*.txt
+
+# Build artefacts
+build/
+*.o
+*.mod
+*.smod
+*.exe
+*.out
+a.out
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
